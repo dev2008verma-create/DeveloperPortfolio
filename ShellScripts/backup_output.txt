@@ -1,0 +1,3 @@
+Backup created successfully!
+Backup filename: backup_2026-12-01_06-41-30.tar.gz
+Backup size: 20K
